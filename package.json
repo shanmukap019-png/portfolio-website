@@ -1,20 +1,11 @@
 {
   "name": "shanmuka-priya-portfolio",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "private": true,
-  "description": "Portfolio 3.0 — Futuristic AI/ML Engineer · GenAI Builder · Full-Stack Developer Command Center for Shanmuka Priya Katta",
+  "description": "Portfolio of Shanmuka Priya Katta, co-founder and design lead at Blurt and Ascension.",
   "scripts": {
-    "dev": "npx serve .",
-    "start": "npx serve ."
+    "dev": "npx serve ."
   },
-  "keywords": [
-    "portfolio",
-    "ai-engineer",
-    "machine-learning",
-    "generative-ai",
-    "full-stack",
-    "shanmuka-priya"
-  ],
   "author": "Shanmuka Priya Katta",
   "license": "MIT"
 }

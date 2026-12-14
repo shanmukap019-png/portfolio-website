@@ -3,3 +3,8 @@ node_modules
 *.log
 .env
 .vercel
+# design drafts stay local
+drafts/
+# resume build output that is not served
+resume/source/verification/
+resume/source/*.html

@@ -1,0 +1,72 @@
+/* Shared, print-first A4 layout. Do not scale down to hide overflowing content. */
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html { background: #e4e4e7; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; }
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 18px auto;
+  padding: 8mm 12mm;
+  background: #fff;
+  color: #151515;
+  font-size: 10pt;
+  line-height: 1.19;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+h1, h2, h3, p, ul { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 26pt; line-height: 1.04; letter-spacing: -.65pt; }
+.headline { margin-top: 3pt; font-size: 11pt; font-weight: 700; }
+.contact { font-size: 9.5pt; margin-top: 5pt; line-height: 1.35; }
+.contact-row { white-space: nowrap; }
+.contact a { text-decoration: underline; text-decoration-color: #a0a0a0; text-underline-offset: 2pt; }
+.separator { padding: 0 4pt; }
+section { margin-top: 7pt; }
+h2 { font-size: 10.5pt; font-weight: 700; padding-bottom: 2.5pt; border-bottom: .6pt solid #909090; margin-bottom: 4pt; }
+.skills p { margin-bottom: 1.5pt; }
+.skills strong { font-weight: 700; }
+.entry { margin-top: 5pt; break-inside: avoid; }
+.entry:first-of-type { margin-top: 0; }
+.entry-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+h3 { font-size: 10.5pt; line-height: 1.2; font-weight: 700; }
+.dates { white-space: nowrap; font-size: 9.5pt; }
+.detail { color: #3d3d3d; font-size: 9.5pt; margin-top: 1.5pt; }
+ul { padding-left: 13pt; margin-top: 2pt; }
+li { padding-left: .5pt; margin-bottom: 1.5pt; }
+.project-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+.project-heading a { font-size: 9pt; white-space: nowrap; text-decoration: underline; text-underline-offset: 1.5pt; }
+.project-label { font-size: 9.5pt; color: #3d3d3d; margin-top: 1.5pt; }
+.stack { display: none; }
+.education .degree { font-size: 10pt; font-weight: 700; }
+.education .institution { margin-top: 2pt; }
+.coursework { margin-top: 2pt; font-size: 9.5pt; }
+/* Dark edition: her site's ink and lilac, strong hierarchy, Blurt as the one highlighted card. */
+.dark { background: #15122B; color: #EFECFA; }
+.dark header { border-bottom: .7pt solid #3A3460; padding-bottom: 4pt; }
+.dark section { margin-top: 5pt; }
+.dark .entry:not(:first-of-type) { margin-top: 4pt; }
+.dark h1 { font-size: 29pt; }
+.dark .headline { color: #C3B9FF; font-weight: 400; letter-spacing: .4pt; font-size: 10.5pt; }
+.dark .contact { color: #CFC9E6; }
+.dark .contact a { text-decoration-color: #5A5288; }
+.dark h2 { color: #F4F2FC; border-color: #3E3866; }
+.dark .detail, .dark .project-label, .dark .dates { color: #C6C0DD; }
+.dark .project-heading a { color: #D9D2FF; }
+.dark .experience:first-of-type {
+  background: #211C3D;
+  border: .6pt solid #4B4380;
+  border-radius: 5pt;
+  padding: 6pt 8pt;
+  margin-bottom: 5pt;
+}
+.dark .experience:first-of-type .detail { color: #DCD6F7; }
+@media print {
+  html { background: transparent; }
+  .page { margin: 0; }
+}
+@media screen and (max-width: 800px) {
+  .page { margin: 0; }
+}

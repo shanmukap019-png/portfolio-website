@@ -1,0 +1,124 @@
+{
+  "name": "Shanmuka Priya Katta",
+  "headline": "Co-founder & Design Lead, Blurt · AI & ML Student",
+  "contacts": [
+    {
+      "text": "shanmukap019@gmail.com",
+      "url": "mailto:shanmukap019@gmail.com"
+    },
+    {
+      "text": "+91 99120 74542",
+      "url": "tel:+919912074542"
+    },
+    {
+      "text": "Hyderabad, Telangana, India"
+    },
+    {
+      "text": "linkedin.com/in/shanmuka-priya-611612388",
+      "url": "https://www.linkedin.com/in/shanmuka-priya-611612388/"
+    },
+    {
+      "text": "github.com/shanmukap019-png",
+      "url": "https://github.com/shanmukap019-png"
+    },
+    {
+      "text": "shanmukapriyakatta.vercel.app",
+      "url": "https://shanmukapriyakatta.vercel.app/"
+    }
+  ],
+  "summary": "AI & ML undergraduate and co-founder of Blurt, a voice dictation app live on Windows and macOS, where I lead product and interface design, build frontend, shape the brand and look after our users. Co-founder and design lead at Ascension, an AI product in private build.",
+  "skills": [
+    {
+      "label": "Product & Design",
+      "text": "Product and interface design, user flows, Figma, brand and launch visuals"
+    },
+    {
+      "label": "Frontend",
+      "text": "HTML, CSS, JavaScript, responsive layouts"
+    },
+    {
+      "label": "Languages",
+      "text": "Python, Java, JavaScript"
+    },
+    {
+      "label": "Machine Learning",
+      "text": "scikit-learn, Pandas, NumPy, OpenCV, PyTorch (learning)"
+    },
+    {
+      "label": "Generative AI",
+      "text": "OpenAI, Gemini and Groq APIs, prompt design, RAG"
+    },
+    {
+      "label": "Backend & Tools",
+      "text": "FastAPI, Flask, REST APIs, Git, GitHub, Vercel, Jupyter, Google Colab"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Co-founder & Design Lead — Blurt",
+      "detail": "Voice dictation app for Windows and macOS · v1.1 released · theblurtapp.vercel.app",
+      "dates": "2026 – Present",
+      "bullets": [
+        "Design the product end to end, from the hold-to-talk flow in the desktop app (hold a shortcut in any app, speak, release, and clean text appears) to the marketing website.",
+        "Build frontend, own the brand and launch visuals, and run user feedback, support and growth for the v1.1 release on Windows and macOS, working with founder Akhil Chiluvari."
+      ]
+    },
+    {
+      "title": "Co-founder & Design Lead — Ascension",
+      "detail": "An AI system for getting real work done · in private build",
+      "dates": "2026 – Present",
+      "bullets": [
+        "Lead product and interface design, frontend and brand for the product, and plan how its first users will be brought in and supported."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Nova AI — Conversational Assistant",
+      "label": "Personal project",
+      "stack": "Python · FastAPI · LLM APIs · JavaScript",
+      "bullets": [
+        "Chat assistant with a FastAPI backend that calls OpenAI, Gemini and Groq APIs and keeps context across turns, so follow-ups like \"now show me that in code\" work."
+      ]
+    },
+    {
+      "name": "FlashDeal Pro — Flash-Sale Simulator",
+      "label": "Team project · OOP course · live",
+      "stack": "Java · Concurrency",
+      "link": {
+        "text": "flashdeal-pro-simulator.vercel.app",
+        "url": "https://flashdeal-pro-simulator.vercel.app"
+      },
+      "bullets": [
+        "Many shoppers order the same products at the same instant; Java locks make sure each unit sells exactly once, and a dashboard shows revenue, units fulfilled and blocked overselling attempts."
+      ]
+    },
+    {
+      "name": "City Twin AI — Urban Flood Risk",
+      "label": "Team project · hackathon",
+      "stack": "Python · scikit-learn · FastAPI",
+      "bullets": [
+        "Model trained on rainfall history and elevation data sorts each city zone into low, moderate or severe flood risk, and a map shows where to act first."
+      ]
+    },
+    {
+      "name": "AI Radiology Assistant — Dental X-ray Research",
+      "label": "Research prototype",
+      "stack": "Python · OpenCV · Deep learning",
+      "bullets": [
+        "OpenCV pipeline that cleans up dental panoramic radiographs and marks anatomical landmarks, as groundwork for screening support. A research prototype, not a clinical tool."
+      ]
+    }
+  ],
+  "achievements_title": "Leadership",
+  "achievements": [
+    "IIT Bombay Campus Ambassador (2025 – present): represent the campus and promote IIT Bombay's learning initiatives among students."
+  ],
+  "education": {
+    "degree": "B.Tech, Artificial Intelligence & Machine Learning",
+    "institution": "MNR University, Sangareddy, Telangana",
+    "dates": "2025 – 2029",
+    "grade": "",
+    "coursework": ""
+  }
+}
