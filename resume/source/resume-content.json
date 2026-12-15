@@ -71,10 +71,10 @@
   "projects": [
     {
       "name": "Nova AI — Conversational Assistant",
-      "label": "Personal project",
-      "stack": "Python · FastAPI · LLM APIs · JavaScript",
+      "label": "Course mini project",
+      "stack": "Python · Flask · Groq API · JavaScript",
       "bullets": [
-        "Chat assistant with a FastAPI backend that calls OpenAI, Gemini and Groq APIs and keeps context across turns, so follow-ups like \"now show me that in code\" work."
+        "Browser chat assistant: a JavaScript front end sends each message to a Python Flask backend, which asks an LLM through the Groq API with a custom system prompt and returns the reply."
       ]
     },
     {
@@ -114,7 +114,7 @@
     "degree": "B.Tech, Artificial Intelligence & Machine Learning",
     "institution": "MNR University, Sangareddy, Telangana",
     "dates": "2025 – 2029",
-    "grade": "",
+    "grade": "CGPA: 8.3",
     "coursework": ""
   }
 }
